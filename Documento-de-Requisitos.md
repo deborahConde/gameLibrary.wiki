@@ -1,39 +1,38 @@
 # Projeto Biblioteca de Games
 
-**Criado por Deborah Condé.**
+Criado por Deborah Condé.
 
-**Documento de Requisitos               **versão. 0.5 (Outubro 2017)**
-
-                                        **versão 1.0 (Janeiro 2019)**
-
-                                        **versão 2.0 (Março 2020)**
-
-Projeto Biblioteca de Games
-
+Documento de Requisitos
+             
+* versão. 0.5 (Outubro 2017)
+* versão 1.0 (Janeiro 2019)
+* versão 2.0 (Março 2020)
 # **1. Introdução**
 
-## **1.1 Escopo**
+## **1.1  Escopo**
 
 Esse projeto tem como meio um trabalho pessoal referente aos diferentes tópicos do curso de ciência da computação da Universidade Federal de Juiz de Fora.
 sendo estes:
 
-Programação + Orientação a Objetos
-Engenharia de Software
-Banco de Dados
-UI (User Interface)
-IA (Machine Learning)
-Crawlers (Robôs)
+* Lógica de Programação
+* Programação + Orientação a Objetos
+* Engenharia de Software
+* Banco de Dados
+* UI (User Interface com Windows Forms)
+* IA (Machine Learning)
+* Crawlers (Robôs)
 
 
-**1.2 Motivação**
+
+**1.2  Motivação**
 
 Essa ideia surgiu a alguns anos atrás, quando comecei a colecionar jogos de videogame originais, desejava que existisse um programa que me ajudasse a manter catalogado os jogos que eu já possuía e suas versões específicas, assim como consultar uma lista de desejo quando quisesse adquirir um jogo novo. Achei uma ou outra versão do projeto online, mas nenhuma tinha todos os requisitos que eu esperava e os aplicativos off-line nem sempre funcionavam em computadores da Apple. Logo após entrar na faculdade e aprender mais programação vi que poderia fazer um aplicativo desse para uso pessoal, e quem sabe futuramente colocá-lo para venda. Finalmente coloquei a ideia em prática, começando por este documento de requisitos.
 
-**2. Descrição Geral**
+# **2. Descrição Geral**
 
 Este documento tem como objetivo especificar os requisitos necessários para a criação e execução do projeto catálogo de jogos de videogame.
 
-**2.1 Funções do Produto**
+## **2.1  Funções do Produto**
 
 - Cadastrar Consoles
 
@@ -41,9 +40,13 @@ Este documento tem como objetivo especificar os requisitos necessários para a c
 
 - Cadastrar listas
 
-- Adicionar jogo a uma lista
+- Vincular Jogo Desejado a Lista de Desejos
 
-- Exibir listas existentes
+- Adicionar jogo a uma ou mais listas
+
+- Favoritar jogos
+
+- Exibir consoles, jogos e listas cadastrados
 
 - Pesquisar um jogo
 
@@ -56,60 +59,55 @@ Este documento tem como objetivo especificar os requisitos necessários para a c
 - Visualização pelas listas criadas
 
 - Busca Online de informações
-
-- Repassar jogos da lista de desejo para a lista dos Sistemas
-
 - Sugerir Jogos para o usuário
 
-**3. Requisitos Específicos**
+# **3. Requisitos Específicos**
 
-**3.1 Requisitos Funcionais** 
+## **3.1  Requisitos Funcionais** 
 
 Os requisitos funcionais são aqueles que são obrigatoriamente necessários para o funcionamento do aplicativo
 
-**1. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar um sistema a sua coleção contendo: Nome do Sistema, Produtora, Geração, Data de Lançamento (dia, mês, ano), Data da Compra (dia, mês, ano), Valor da Compra, Código Serial, descrição, own(not own) e versão.
+*  **1. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar um sistema a sua coleção contendo: Nome do Sistema, Produtora, Geração, Data de Lançamento (dia, mês, ano), Data da Compra (dia, mês, ano), Valor da Compra, Código Serial, descrição, own(not own), imagem, versão (slim, fat, etc).
 
-**2. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar um jogo a sua coleção contendo Nome do Jogo, Sistema, Gênero, subgenero, Franquia, Produtora, Diretor, Desenvolvedor, Data de Lançamento (dia, mês, ano), Data da Compra (dia, mês, ano), Valor da Compra, Nota para o jogo, Capa, ESRB, Status (Não Jogado, Jogando, Incompleto, Zerado, Completo), versão (comum, especial, digital, Expansão), Outras Plataformas, Código de Barra e Estado do jogo (completo, com caixa/sem manual, sem caixa/com manual, somente jogo) e descrição
+*  **2. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar um jogo a sua coleção contendo Nome do Jogo, Sistema, Gênero, subgenero, Franquia, Produtora, Diretor, Desenvolvedor, Data de Lançamento (dia, mês, ano), Data da Compra (dia, mês, ano), Valor da Compra, Nota para o jogo (0 a 100), Capa, ESRB, Status (Não Jogado, Jogando, Incompleto, Zerado, Completo), versão (comum, especial, digital, Expansão), Outras Plataformas, Código de Barra, Estado do jogo (completo, com caixa/sem manual, sem caixa/com manual, somente jogo) e descrição
 
-**3. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar jogos em uma lista nomeada wishlist contendo nome do jogo, sistema, gênero, franquia, produtora, Data de Lançamento (dia, mês, ano), valor a gastar, ESRB, Outras Plataformas, e Descrição
+*  **3. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar jogos em uma lista nomeada wishlist (Lista de Desejo) contendo nome do jogo, sistema, gênero, franquia, produtora, Data de Lançamento (dia, mês, ano), valor a gastar, ESRB, Outras Plataformas, e Descrição
 
-**4. Requisito Funcional**: O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar Listas, contendo nome da lista
+*  **4. Requisito Funcional**: O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar Listas, contendo nome da lista.
 
-**5. Requisito Funcional**: O sistema deverá permitir ao usuário adicionar um jogo a uma lista pré-existente exceto a lista de desejos que deverá ser utilizada como outro tipo de lista.
+*  **5. Requisito Funcional**: O sistema deverá permitir ao usuário adicionar um jogo a uma lista sem aumentar a contagem total de jogos.
 
-**6. Requisito Funcional**: O sistema deverá permitir ao usuário pesquisar pelos itens cadastrados no sistema
+*  **6. Requisito Funcional**: O sistema deverá permitir ao usuário pesquisar por qualquer categoria cadastrada no sistema. (Nome, nota, produtora, etc)
 
-**7. Requisito Funcional:** O sistema deverá emitir relatórios dos totais dos itens cadastrados, como total de sistemas, total de jogos por sistema, total de jogos geral, total de jogos desejados.
+*  **7. Requisito Funcional**: O sistema deverá permitir ao usuário favoritar um jogo da sua coleção
 
-**8. Requisito Funcional:** O sistema deverá emitir relatórios monetários dos itens cadastrados como, valor total dos sistemas, valor total dos jogos por sistema, valor total dos jogos totais, valor dos jogos desejados
+*  **8. Requisito Funcional:** O sistema deverá gerar relatórios com informaçoes dos totais dos itens cadastrados, como total de sistemas, total de jogos por sistema, total de jogos geral, total de jogos desejados.
 
-**3.2 Requisitos não funcionais**
+*  **9. Requisito Funcional:** O sistema deverá gerar relatórios com informações como valor total dos sistemas, valor total dos jogos por sistema, valor total dos jogos totais, valor dos jogos desejados
 
-Requisitos não funcionais são aqueles que fazem parte do funcionamento do aplicativo em meios técnicos
+* ## **3.2 Requisitos não funcionais**
 
-**1. Requisito Não Funcional:** O programa será desenvolvido em .Net C#.
+* Requisitos não funcionais são aqueles que fazem parte do funcionamento do aplicativo em meios técnicos
 
-**2. Requisito Não Funcional:** O programa utilizará banco de dados SQL para armazenamento das informações.
+* ### ### **1. Requisito Não Funcional:** O programa será desenvolvido em .Net C#.
 
-**3**. **Requisito Não Funcional**: O programa deverá buscar informações via internet baseado no nome do jogo e auto preencher as informações, sendo possível que o usuário as mude se julgar necessário.
+* ### **2. Requisito Não Funcional:** O programa utilizará banco de dados MySQL para armazenamento das informações.
 
-4. **Requisito Não Funcional:** As fotos dos jogos deverão ser adicionadas automaticamente via internet quando o usuário adicionar um jogo a sua coleção para que não haja necessidade do próprio usuário dar upload em cada uma das capas dos jogos que adicionar.
+* ### **3. **Requisito Não Funcional**: O programa deverá buscar informações via internet baseado no nome do jogo, ou no seu código de barra e auto preencher as informações, sendo possível que o usuário as mude se julgar necessário.
 
-5. **Requisito Não Funcional:** O programa deverá funcionar OFFLINE, o acesso à internet deve ser limitado para as buscas.
+* ### 4. **Requisito Não Funcional:** As fotos dos jogos deverão ser adicionadas automaticamente via internet pela busca para que não haja necessidade do próprio usuário dar upload em cada uma das capas dos jogos que adicionar.
 
-**6. Requisito Não Funcional:** O sistema deverá exibir os sistemas pré cadastrados, as listas pré criadas e a lista de desejo por meio de listas selecionáveis do lado esquerdo do programa.
+*  5. **Requisito Não Funcional:** O programa deverá funcionar OFFLINE, o acesso à internet deve ser limitado para as buscas.
 
-**7. Requisito Não Funcional:** O sistema deverá permitir ao usuário dois modos de visualização da sua coleção: Um por meio de uma listagem – visão geral, outro por meio das capas do jogo.
+* 6. Requisito Não Funcional:** O sistema deverá exibir os sistemas pré cadastrados, as listas pré criadas e a lista de desejo por meio de listas selecionáveis do lado esquerdo do programa.
 
-[https://lh4.googleusercontent.com/4_5P8tRBUhhx6TkA_hjh6QPGMF0M9x5XTT2kshnC3OeAKLnz4l-HVUb9AdwwG3zO7Syw-tO1r1GviW6yHnNDsu_naxMptTj0H3vqWo86OjMhjEGB5Aigr1vpd72FYBZZVhiIE34j](https://lh4.googleusercontent.com/4_5P8tRBUhhx6TkA_hjh6QPGMF0M9x5XTT2kshnC3OeAKLnz4l-HVUb9AdwwG3zO7Syw-tO1r1GviW6yHnNDsu_naxMptTj0H3vqWo86OjMhjEGB5Aigr1vpd72FYBZZVhiIE34j)
+*  **7. Requisito Não Funcional:** O sistema deverá permitir ao usuário dois modos de visualização da sua coleção: Um por meio de uma listagem – visão geral, outro por meio das capas do jogo.
 
-[https://lh4.googleusercontent.com/GPnVhFMKeu2pEEa-DvmVLN7XRPmmJRVZC7nffrf3gd4qee-tJzoQ9Z9P4TzXIbwtI-g55KRRs55j25VEkAVSqmC1EUyfDygXfaMVNZcuJD-H-wLvHmTm3y1E3C9QXbNYD24HCW5d](https://lh4.googleusercontent.com/GPnVhFMKeu2pEEa-DvmVLN7XRPmmJRVZC7nffrf3gd4qee-tJzoQ9Z9P4TzXIbwtI-g55KRRs55j25VEkAVSqmC1EUyfDygXfaMVNZcuJD-H-wLvHmTm3y1E3C9QXbNYD24HCW5d)
+# **4. Caso de Uso**
 
-**4. Caso de Uso**
+## **4.1 Especificação de Caso de Uso**
 
-**4.1 Especificação de Caso de Uso**
-
-**Caso de uso 01: Cadastrar Sistema**
+### **Caso de uso 01: Cadastrar Sistema**
 
 **Ator Principal:** Usuário
 
@@ -160,21 +158,17 @@ Não aplicável.
 
 1. O campo nome do sistema não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao nome do sistema;
 2. O campo produtora não foi completamente preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo produtora;
-3. O campo Geração não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo geração;
+3. O campo Geração não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo geração
 
-Requisito de Interface
+**- Pós-condições:** Imagem do sistema cadastrado aparecendo na coluna de sistemas 
 
-[https://lh5.googleusercontent.com/-1ZLzqiMLfnZ9sEWLyKvDSIMeRKUnJJ5C5dHQKe4ANXZoTQcCRmb7d9qbFZ_hk7Uq8zBUD7-_02vgeDWfJvfqxS79XG7vLLioFQK-03qr3sdiblsE3cBpbDadP8C8PAQx5YNPoSj](https://lh5.googleusercontent.com/-1ZLzqiMLfnZ9sEWLyKvDSIMeRKUnJJ5C5dHQKe4ANXZoTQcCRmb7d9qbFZ_hk7Uq8zBUD7-_02vgeDWfJvfqxS79XG7vLLioFQK-03qr3sdiblsE3cBpbDadP8C8PAQx5YNPoSj)
-
-**Pós-condições:**
-
-**Requisitos não funcionais:**
+**- Requisitos não funcionais:**
 
 Não aplicável.
 
-**Regras de Negócio:**
+**- Regras de Negócio:**
 
-RN1: Os campos obrigatórios para criação são Título, Produtora e Geração
+RN1: Os campos obrigatórios para criação são Nome, Produtora e Geração
 
 **Caso de uso 02: Cadastrar Jogo**
 
@@ -233,14 +227,6 @@ Não aplicável.
 1. O campo nome do jogo não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao nome do jogo;
 2. O campo produtora não foi completamente preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo produtora;
 3. O campo sistema não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo geração;
-
-**Requisito de Interface**
-
-[https://lh6.googleusercontent.com/7ski1DK2gFeFcaw6nfr1lTtuPhrpnTZ5oX3p7fb7zliw7P8jOoYCAlnFxluu3VioKjZ6GJOVkrUy-jZYMxOZNQehKAxoXCnOJvA2hUqGR8bum8qi_p3Q-n44to_qSGLAcSGiAIlk](https://lh6.googleusercontent.com/7ski1DK2gFeFcaw6nfr1lTtuPhrpnTZ5oX3p7fb7zliw7P8jOoYCAlnFxluu3VioKjZ6GJOVkrUy-jZYMxOZNQehKAxoXCnOJvA2hUqGR8bum8qi_p3Q-n44to_qSGLAcSGiAIlk)
-
-[https://lh3.googleusercontent.com/pvqetRJ2kbiBxHTjfQabDGTMnMefIeZz9g2ysM9UvCZ_RgzxxH0kfNT9hso6tPCdICY1tBrNlcgRC0_TO3J13cHDQWMITDeIYkGvQCUXJmXEMp0mMW7GoCPsqXcH6Bzp__1mNCTg](https://lh3.googleusercontent.com/pvqetRJ2kbiBxHTjfQabDGTMnMefIeZz9g2ysM9UvCZ_RgzxxH0kfNT9hso6tPCdICY1tBrNlcgRC0_TO3J13cHDQWMITDeIYkGvQCUXJmXEMp0mMW7GoCPsqXcH6Bzp__1mNCTg)
-
-[https://lh3.googleusercontent.com/RfacXN-Jo57QWVJJYwCNuZ6wKlB5EP41Ctwlm-7uvXeTjeFT9RRk_LnXnLFytzB9EhQ-894a6epkMruq-bmX7FtnMKrMRTDD3CkvBecI7NV1sDT66gvuG1-1H1WR9hyNEW1eeXkP](https://lh3.googleusercontent.com/RfacXN-Jo57QWVJJYwCNuZ6wKlB5EP41Ctwlm-7uvXeTjeFT9RRk_LnXnLFytzB9EhQ-894a6epkMruq-bmX7FtnMKrMRTDD3CkvBecI7NV1sDT66gvuG1-1H1WR9hyNEW1eeXkP)
 
 **Pós-condições:**
 
