@@ -232,7 +232,7 @@ Não aplicável.
 
 RN1: Os campos obrigatórios para criação são Nome do Jogo, console e Produtora
 
-**Caso de Uso 03: Criar Lista**
+### **Caso de Uso 03: Criar Lista**
 
 **- Ator Principal:** Usuário
 
@@ -270,11 +270,7 @@ Não aplicável.
 
 ****não há.
 
-**Requisito de Interface**
-
-[https://lh3.googleusercontent.com/_3AKfZ9GpVNObW-Qx_4q6jWjLDGyeDlzSKQwWbqplNSCD-cBRGKiIBrpON-fkoHIjTFEAk8BvxPMTMH1K_OPBbOFB9uwwMwkYqwS3vWyVddIAJQ6ljvXc2z46mRQhUpk5C05pgwy](https://lh3.googleusercontent.com/_3AKfZ9GpVNObW-Qx_4q6jWjLDGyeDlzSKQwWbqplNSCD-cBRGKiIBrpON-fkoHIjTFEAk8BvxPMTMH1K_OPBbOFB9uwwMwkYqwS3vWyVddIAJQ6ljvXc2z46mRQhUpk5C05pgwy)
-
-**Caso de uso 04: Adicionar Jogo a uma Lista**
+### **Caso de uso 04: Adicionar Jogo a uma Lista**
 
 **Ator Principal:** Usuário
 
@@ -301,7 +297,7 @@ Os jogos continuaram na lista dos seus respectivos sistemas e continuaram contan
 
 ****não há.
 
-**Caso de Uso 05: Adicionar jogo Lista de Desejo**
+### **Caso de Uso 05: Adicionar jogo Lista de Desejo**
 
 **Ator Principal:** Usuário
 
@@ -339,7 +335,7 @@ Não aplicável.
 **Regras de Negócio:**
 
 **não há
-**Caso de uso 06: Pesquisar Jogo**
+### **Caso de uso 06: Pesquisar Jogo**
 
 **Ator Principal:** Usuário
 
@@ -367,7 +363,7 @@ Não aplicável.
 
 **RN3**: A pesquisa não deverá encontrar resultados em caixas-texto usadas nas descrições dos jogos e consoles, somente em atributos
 
-**Caso de uso 07: Relatório jogos total**
+### **Caso de uso 07: Relatório jogos total**
 
 **Ator Principal:** Usuário
 
