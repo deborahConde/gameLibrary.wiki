@@ -59,13 +59,14 @@ Este documento tem como objetivo especificar os requisitos necessários para a c
 - Visualização pelas listas criadas
 
 - Busca Online de informações
+
 - Sugerir Jogos para o usuário
 
 # **3. Requisitos Específicos**
 
 ## **3.1  Requisitos Funcionais** 
 
-Os requisitos funcionais são aqueles que são obrigatoriamente necessários para o funcionamento do aplicativo
+Os requisitos funcionais são aqueles que são obrigatórios para o funcionamento do aplicativo
 
 *  **1. Requisito Funcional:** O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar um sistema a sua coleção contendo: Nome do Sistema, Produtora, Geração, Data de Lançamento (dia, mês, ano), Data da Compra (dia, mês, ano), Valor da Compra, Código Serial, descrição, own(not own), imagem, versão (slim, fat, etc).
 
@@ -75,7 +76,7 @@ Os requisitos funcionais são aqueles que são obrigatoriamente necessários par
 
 *  **4. Requisito Funcional**: O sistema deverá permitir ao usuário incluir, alterar, excluir e consultar Listas, contendo nome da lista.
 
-*  **5. Requisito Funcional**: O sistema deverá permitir ao usuário adicionar um jogo a uma lista sem aumentar a contagem total de jogos.
+*  **5. Requisito Funcional**: O sistema deverá permitir ao usuário adicionar um jogo a uma lista sem alterar a contagem total de jogos.
 
 *  **6. Requisito Funcional**: O sistema deverá permitir ao usuário pesquisar por qualquer categoria cadastrada no sistema. (Nome, nota, produtora, etc)
 
@@ -85,47 +86,48 @@ Os requisitos funcionais são aqueles que são obrigatoriamente necessários par
 
 *  **9. Requisito Funcional:** O sistema deverá gerar relatórios com informações como valor total dos sistemas, valor total dos jogos por sistema, valor total dos jogos totais, valor dos jogos desejados
 
-* ## **3.2 Requisitos não funcionais**
+## **3.2 Requisitos não funcionais**
 
 * Requisitos não funcionais são aqueles que fazem parte do funcionamento do aplicativo em meios técnicos
 
-* ### ### **1. Requisito Não Funcional:** O programa será desenvolvido em .Net C#.
+* 1. **Requisito Não Funcional:** O programa será desenvolvido em .Net C#.
 
-* ### **2. Requisito Não Funcional:** O programa utilizará banco de dados MySQL para armazenamento das informações.
+* 2. **Requisito Não Funcional:** O programa utilizará banco de dados MySQL para armazenamento das informações.
 
-* ### **3. **Requisito Não Funcional**: O programa deverá buscar informações via internet baseado no nome do jogo, ou no seu código de barra e auto preencher as informações, sendo possível que o usuário as mude se julgar necessário.
+* 3. **Requisito Não Funcional**: O programa deverá buscar informações via internet baseado no nome do jogo, ou no seu código de barra e auto preencher as informações, sendo possível que o usuário as mude se julgar necessário.
 
-* ### 4. **Requisito Não Funcional:** As fotos dos jogos deverão ser adicionadas automaticamente via internet pela busca para que não haja necessidade do próprio usuário dar upload em cada uma das capas dos jogos que adicionar.
+* 4. **Requisito Não Funcional:** As fotos dos jogos deverão ser adicionadas automaticamente via internet pela busca para que não haja necessidade do próprio usuário dar upload em cada uma das capas dos jogos que adicionar.
 
-*  5. **Requisito Não Funcional:** O programa deverá funcionar OFFLINE, o acesso à internet deve ser limitado para as buscas.
+* 5. **Requisito Não Funcional:** O programa deverá funcionar OFFLINE, o acesso à internet deve ser limitado para as buscas.
 
-* 6. Requisito Não Funcional:** O sistema deverá exibir os sistemas pré cadastrados, as listas pré criadas e a lista de desejo por meio de listas selecionáveis do lado esquerdo do programa.
+* 6. **Requisito Não Funcional:** O sistema deverá exibir os sistemas pré cadastrados, as listas pré criadas e a lista de desejo por meio de listas selecionáveis do lado esquerdo do programa.
 
-*  **7. Requisito Não Funcional:** O sistema deverá permitir ao usuário dois modos de visualização da sua coleção: Um por meio de uma listagem – visão geral, outro por meio das capas do jogo.
+* 7. **Requisito Não Funcional:** O sistema deverá permitir ao usuário dois modos de visualização da sua coleção: Um por meio de uma listagem – visão geral, outro por meio das capas do jogo (default).
 
 # **4. Caso de Uso**
 
 ## **4.1 Especificação de Caso de Uso**
 
-### **Caso de uso 01: Cadastrar Sistema**
+### **Caso de uso 01: Cadastrar Console**
 
-**Ator Principal:** Usuário
+**- Ator Principal:** Usuário
 
-**Sumário:** Este caso de uso é iniciado pelo usuário quando ele requisita ao sistema um cadastro de sistema de jogos, selecionado a partir de uma interface de cadastro. O objetivo deste caso de uso é possibilitar que ocorra o cadastro de sistemas de jogos, a consulta, a alteração ou a exclusão daqueles já existentes.
+**Sumário:** Este caso de uso é iniciado pelo usuário quando ele requisita ao sistema um cadastro de console, selecionado a partir de uma interface de cadastro. O objetivo deste caso de uso é possibilitar que ocorra o cadastro de consoles de jogos, a consulta, a alteração ou a exclusão daqueles já existentes.
 
-**Pré-Condições:**
+**- Pré-Condições:**
 
 Não aplicável.
 
-**Fluxo Principal:**
+**- Fluxo Principal:**
 
 1. O usuário acessa o sistema;
 2. O usuário solicita um novo cadastro selecionando o botão novo sistema na interface;
 3. O usuário preenche as informações obrigatórias: Nome do Sistema, Produtora e Geração;
 4. O usuário clica em criar;
 5. O sistema fecha a interface;
+6. O sistema adiciona o ícone do sistema cadastrado na interface principal
 
-**Fluxo Alternativo:**
+**- Fluxo Alternativo:**
 
 1. O usuário seleciona o botão pesquisar ao invés de digitar as informações;
 2. O sistema exibe a interface de pesquisa;
@@ -134,7 +136,7 @@ Não aplicável.
 5. O usuário clica em criar;
 6. O sistema fecha a interface;
 
-**Subfluxo: Operação Alterar:**
+**- Subfluxo: Operação Alterar:**
 
 1. O usuário dá um clique duplo no sistema previamente criado
 2. O sistema reabre a interface de novo cadastro mas com as informações já completas
@@ -145,16 +147,16 @@ Não aplicável.
 **Subfluxo: Operação Excluir:**
 
 1. O usuário clica com o botão direito no sistema previamente cadastrado pela lista de sistemas a esquerda do programa;
-2. O sistema exibe uma pequena interface de menu;
+2. O sistema exibe a interface com as informacoes previamente cadastradas;
 3. O usuário seleciona a opção excluir;
-4. o sistema fecha a interface de menu e exclui o sistema (e todos os jogos associados a ele são realocados para a lista chamada loose);
+4. o sistema fecha a interface de menu e exclui o sistema (e todos os jogos associados a ele);
 
-**Subfluxo: Operação Consultar:**
+**- Subfluxo: Operação Consultar:**
 
 1. O usuário seleciona o sistema pré cadastrado pela listas de sistemas a esquerdo do programa
 2. a interface do lado direito exibe as informações previamente cadastradas
 
-**Fluxos de Exceção:**
+**- Fluxos de Exceção:**
 
 1. O campo nome do sistema não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao nome do sistema;
 2. O campo produtora não foi completamente preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo produtora;
@@ -162,9 +164,7 @@ Não aplicável.
 
 **- Pós-condições:** Imagem do sistema cadastrado aparecendo na coluna de sistemas 
 
-**- Requisitos não funcionais:**
-
-Não aplicável.
+**- Requisitos não funcionais:** Não aplicável.
 
 **- Regras de Negócio:**
 
@@ -172,19 +172,17 @@ RN1: Os campos obrigatórios para criação são Nome, Produtora e Geração
 
 **Caso de uso 02: Cadastrar Jogo**
 
-**Ator Principal:** Usuário
+**- Ator Principal:** Usuário
 
-**Sumário:** Este caso de uso é iniciado pelo usuário quando ele requisita ao sistema um cadastro de um jogo, selecionado a partir de uma interface de cadastro. O objetivo deste caso de uso é possibilitar que ocorra o cadastro de de jogos, a consulta, a alteração ou a exclusão daqueles já existentes.
+**- Sumário:** Este caso de uso é iniciado pelo usuário quando ele requisita ao sistema um cadastro de um jogo, selecionado a partir de uma interface de cadastro. O objetivo deste caso de uso é possibilitar que ocorra o cadastro de de jogos, a consulta, a alteração ou a exclusão daqueles já existentes.
 
-**Pré-Condições:**
-
-Não aplicável.
-
-**Fluxo Principal:**
+**- Pré-Condições:**
+Ter um console pré cadastrado para que o jogo tenha um console associado a ele
+**- Fluxo Principal:**
 
 1. O usuário acessa o sistema;
 2. O usuário solicita um novo cadastro selecionando o botão novo jogo na interface;
-3. O usuário preenche as informações obrigatórias: Nome do Jogo, Sistema, Produtora, ;
+3. O usuário preenche as informações obrigatórias: Nome do Jogo, Console, Produtora, ;
 4. O usuário clica em criar;
 5. O sistema fecha a interface;
 
@@ -192,59 +190,55 @@ Não aplicável.
 
 1. O usuário seleciona o botão pesquisar ao invés de digitar as informações;
 2. O sistema exibe a interface de pesquisa;
-3. O usuário digita o nome do sistema que deseja pesquisar;
+3. O usuário digita o nome do jogo que deseja pesquisar;
 4. O sistema auto-completa as informações baseadas na pesquisa;
 5. O usuário clica em criar;
 6. O sistema fecha a interface;
 
-**Fluxo Alternativo 2:**
-
-1. O usuário adiciona um jogo no qual não tem o sistema
-2. O sistema adiciona o jogo a uma lista alternativa chamada "sem sistema"
-
-**Subfluxo: Operação Alterar:**
+**- Subfluxo: Operação Alterar:**
 
 1. O usuário dá um clique duplo no jogo previamente criado
 2. O sistema reabre a interface de novo cadastro mas com as informações já completas
 3. O usuário altera as informações que julgar necessário
-4. O usuário clica em criar;
+4. O usuário clica em "Game";
 5. O sistema fecha a interface
 
 **Subfluxo: Operação Excluir:**
 
 1. O usuário clica com o botão direito no jogo previamente cadastrado pela lista de sistemas a esquerda do programa;
-2. O sistema exibe uma pequena interface de menu;
+2. O sistema reabre a interface de novo cadastro mas com as informacoes ja completas;
 3. O usuário seleciona a opção excluir;
-4. o sistema fecha a interface de menu e exclui o sistema (e todos os jogos associados a ele são realocados para a lista chamada loose);
+4. o sistema fecha a interface de menu e exclui o jogo
 
 **Subfluxo: Operação Consultar:**
 
 1. O usuário seleciona o jogo pré cadastrado pela listas de sistemas a esquerdo do programa
 2. a interface do lado direito exibe as informações previamente cadastradas
 
-**Fluxos de Exceção:**
+**- Fluxos de Exceção:**
 
 1. O campo nome do jogo não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao nome do jogo;
 2. O campo produtora não foi completamente preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo produtora;
 3. O campo sistema não foi preenchido. Sistema exibe uma mensagem e retorna a entrada ao campo geração;
 
-**Pós-condições:**
+**- Pós-condições:**
+O jogo cadastrado aparece na lista do console associado 
 
-**Requisitos não funcionais:**
+**- Requisitos não funcionais:**
 
 Não aplicável.
 
 **Regras de Negócio:**
 
-RN1: Os campos obrigatórios para criação são Nome do Jogo e Produtora
+RN1: Os campos obrigatórios para criação são Nome do Jogo, console e Produtora
 
 **Caso de Uso 03: Criar Lista**
 
-**Ator Principal:** Usuário
+**- Ator Principal:** Usuário
 
-**Sumário:** Este caso de uso é iniciado pelo usuário quando ele requisita ao sistema uma nova lista, selecionado a partir do menu a esquerda pelo botão +. O objetivo deste caso de uso é possibilitar a criação de uma nova lista para o usuário adicionar os itens que desejar.
+**- Sumário:** Este caso de uso é iniciado pelo usuário quando ele requisita ao sistema uma nova lista, selecionado a partir do menu a esquerda pelo botão +. O objetivo deste caso de uso é possibilitar a criação de uma nova lista para o usuário adicionar os itens que desejar.
 
-**Pré-Condições:**
+**- Pré-Condições:**
 
 Não aplicável.
 
@@ -336,7 +330,7 @@ Lista de Desejo deve estar disponível desde o primeiro momento do sistema, pré
 
 **Pós-condições:**
 
-O jogo selecionado é excluído da lista de desejo e adicionado na lista do sistema para o qual foi cadastrado
+O jogo selecionado é excluído da lista de desejo e adicionado na lista do console para o qual foi cadastrado
 
 **Requisitos não funcionais:**
 
@@ -344,10 +338,7 @@ Não aplicável.
 
 **Regras de Negócio:**
 
-****não há.
-
-[https://lh5.googleusercontent.com/WQq98frL73K29Wz7tRnqSu_-WdMYGQhAt0ZHQJZk6jOk7i5CcyRof4c-8T2FN12iOLfuVZ13znMOvDBu8TTcVDGRcDlGrjtjlibM7W4KkWRZyx3Lc2RfzrksBsPkxvVBEhCKV1df](https://lh5.googleusercontent.com/WQq98frL73K29Wz7tRnqSu_-WdMYGQhAt0ZHQJZk6jOk7i5CcyRof4c-8T2FN12iOLfuVZ13znMOvDBu8TTcVDGRcDlGrjtjlibM7W4KkWRZyx3Lc2RfzrksBsPkxvVBEhCKV1df)
-
+**não há
 **Caso de uso 06: Pesquisar Jogo**
 
 **Ator Principal:** Usuário
@@ -361,7 +352,7 @@ Não aplicável.
 **Fluxo Principal:**
 
 1. O usuário acessa o sistema;
-2. O usuário seleciona o campo lupa e digita o nome do jogo pesquisado
+2. O usuário seleciona o campo lupa e digita a string que quer pesquisar
 3. o sistema retorna os resultados da busca
 
 **Pós-condições:**
@@ -372,11 +363,9 @@ Não aplicável.
 
 **RN1:** A pesquisa deverá ser feita de modo literal, com palavras chaves, e encontrar resultados sem acento e com acento
 
-**RN2**: A pesquisa deverá retornar todos os resultados, sejam eles nomes de jogos, listas, sistemas e atributos.
+**RN2**: A pesquisa deverá retornar todos os resultados, sejam eles nomes de jogos, listas, consoles e atributos.
 
-**RN3**: A pesquisa não deverá encontrar resultados em caixas-texto usadas nas descrições dos jogos e sistemas, somente em atributos
-
-[https://lh6.googleusercontent.com/b_uL88XJDdv12EYuDPp2XS95rchUfO0aAphVesb8FCHOX-6lWvz_o-Spkb6M9p37Gr8JmOcRuuxTcct7uJwZiQMRHdX3h1EzF3G6hUS1n-JGBS-X6hAjdD4kiRAVC7j404eMXDXk](https://lh6.googleusercontent.com/b_uL88XJDdv12EYuDPp2XS95rchUfO0aAphVesb8FCHOX-6lWvz_o-Spkb6M9p37Gr8JmOcRuuxTcct7uJwZiQMRHdX3h1EzF3G6hUS1n-JGBS-X6hAjdD4kiRAVC7j404eMXDXk)
+**RN3**: A pesquisa não deverá encontrar resultados em caixas-texto usadas nas descrições dos jogos e consoles, somente em atributos
 
 **Caso de uso 07: Relatório jogos total**
 
